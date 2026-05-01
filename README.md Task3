@@ -1,0 +1,61 @@
+# Tic-Tac-Toe-web-application
+# ❌⭕ Tic-Tac-Toe Web Application
+
+## 📌 Task Description
+Build a tic-tac-toe web application where:
+- Two players can play the game
+- User clicks are handled
+- Game state is tracked
+- Winning conditions are checked
+
+---
+
+## 🚀 Features
+✔ Two-player game (X and O)  
+✔ Detects winner  
+✔ Detects draw  
+✔ Restart game option  
+✔ Interactive UI  
+
+---
+
+## 🛠 Technologies Used
+- HTML
+- CSS
+- JavaScript
+
+---
+
+## 📂 Project Structure
+
+---
+
+## ⚡ How It Works
+
+### 🎮 Gameplay
+- Player X starts first
+- Players take turns clicking cells
+- First to align 3 marks wins
+
+### 🏆 Winning Conditions
+- Rows
+- Columns
+- Diagonals
+
+### 🔄 Restart
+- Resets board and starts new game
+
+---
+
+## ▶️ How to Run
+1. Download or clone repository
+2. Open `index.html` in browser
+
+---
+
+## 📸 Output
+Interactive Tic-Tac-Toe game playable in browser.
+
+---
+## 👩‍💻 Author
+Your Name
